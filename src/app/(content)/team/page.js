@@ -15,7 +15,7 @@ const teamMembers = [
   {
     img: "/team/machandop.png",
     title: "Machinist and Operator",
-    name: "Christopher Errera"
+    name: "Christopher Herrera"
   },
   {
     img: "/team/caddesign.png",
@@ -49,8 +49,8 @@ const teamMembers = [
   },
   {
     img: "/team/programmer.png",
-    title: "Programmer",
-    name: "Zack Barker"
+    title: "Co-Prototyper and Fabricator",
+    name: "Zachary Barker"
   },
   {
     img: "/team/marketer.png",
