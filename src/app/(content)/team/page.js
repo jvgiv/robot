@@ -15,7 +15,7 @@ const teamMembers = [
   {
     img: "/team/machandop.png",
     title: "Machinist and Operator",
-    name: "Christopher Herrera"
+    name: "Christopher Errera"
   },
   {
     img: "/team/caddesign.png",
