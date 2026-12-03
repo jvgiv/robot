@@ -20,12 +20,16 @@ export default function Footer() {
         <a href="https://www.instagram.com/tollgate_robo_team" target="_blank">
           Instagram ↗
         </a>
+
+{/*}
         <a
           href="https://drive.google.com/file/d/1YPhWvNXUeIanQ9ZkhAZHXmJwCadfhZ1R/view"
           target="_blank"
         >
           Sponsorship Packet ↗
         </a>
+
+*/}
         <Link
           // href="https://www.gofundme.com/f/help-robotitans-compete-in-world-championship"
           href='/sponsorship'
