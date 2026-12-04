@@ -49,17 +49,17 @@ const teamMembers = [
   },
   {
     img: "/team/programmer.png",
-    title: "Distracted Specialist",
-    name: "Zachary Barker"
+    title: "CADD Specialist",
+    name: "Zack Barker"
   },
   {
     img: "/team/marketer.png",
-    title: "Marketing Specialist",
+    title: "Builder and Lead Marketer",
     name: "Aiden Bricker"
   },
   {
     img: "/team/designer2.png",
-    title: "Captain Daddy",
+    title: "Captain | Fabricator and Design Specialist",
     name: "Matthew St. Laurent"
   },
 ];
