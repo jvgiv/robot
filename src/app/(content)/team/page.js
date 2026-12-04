@@ -49,7 +49,7 @@ const teamMembers = [
   },
   {
     img: "/team/programmer.png",
-    title: "Loser",
+    title: "Distracted Specialist",
     name: "Zachary Barker"
   },
   {
