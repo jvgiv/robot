@@ -59,7 +59,7 @@ const teamMembers = [
   },
   {
     img: "/team/designer2.png",
-    title: "Designer",
+    title: "Captain Daddy",
     name: "Matthew St. Laurent"
   },
 ];
