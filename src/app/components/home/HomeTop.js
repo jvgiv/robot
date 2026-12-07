@@ -26,13 +26,7 @@ export default function HomeTop() {
           >
             Donate Now ↗
           </a>
-          <a
-            href="https://drive.google.com/file/d/1YPhWvNXUeIanQ9ZkhAZHXmJwCadfhZ1R/view"
-            target="_blank"
-            className="btn btn-outline"
-          >
-            Sponsorship Packet
-          </a>
+
         </div>
       </div>
     </section>
